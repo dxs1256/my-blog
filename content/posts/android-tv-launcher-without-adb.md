@@ -11,7 +11,7 @@ title: "ADB 打不开，长虹电视改属性换桌面"
 description: "长虹 75T50H 没有开发者选项、ADB 永远 unauthorized，网上教程第一步就走不下去。不 root 不刷机，用 Termux 改一条系统属性把默认桌面换成 Aerial，附三个误判和完整回滚方案。"
 categories:
   - 影音娱乐
-image: "https://bing.ee123.net/img/rand?seed=changhong-tv-launcher-no-adb"
+image: "https://bing.ee123.net/img/rand?seed=android-tv-launcher-without-adb"
 ---
 
 家里这台长虹 75T50H 买回来第一周，我就想把它自带的首页换掉：开机先撞一段推荐位，首页一半版面在推会员和热播剧，想找自己装的 App 得往下按好几下。
