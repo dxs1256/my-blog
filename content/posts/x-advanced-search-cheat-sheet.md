@@ -14,8 +14,6 @@ image: "https://bing.ee123.net/img/rand?seed=x-advanced-search-syntax-guide"
 
 最近发现 X 的搜索比想象中强大，用对语法能省掉半夜刷无效内容的时间。
 
-项目地址：https://help.twitter.com/en/using-twitter/twitter-advanced-search
-
 ## 🔍 基础语法能力
 
 X 内置的高级搜索语法其实很少，核心就是 **关键词 + 过滤器** 组合：
