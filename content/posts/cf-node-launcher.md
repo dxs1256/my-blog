@@ -16,7 +16,7 @@ image: "https://bing.ee123.net/img/rand?seed=cf-node-launcher"
 
 我最近发现了 cf-node-launcher，一键部署 Cloudflare Pages 节点，自动筛选住宅网络 ProxyIP，内置 31 个测速入口，支持 SOCKS5、HTTP 出站，兼容 Clash、sing-box、小火箭，配置热更新无需重新部署，本地运行仅需 Python 3.9+，无需 Docker 或额外依赖。
 
-项目地址：https://github.com/0xkaka/cf-node-launcher（在线体验：https://cf-edge-kit.pages.dev）
+项目地址：[github.com/0xkaka/cf-node-launcher](https://github.com/0xkaka/cf-node-launcher)（在线体验：[cf-edge-kit.pages.dev](https://cf-edge-kit.pages.dev)）
 
 本地跑起来的首页，节点部署、订阅、测速入口都在这一个页面里：
 
