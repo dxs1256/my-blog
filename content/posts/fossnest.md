@@ -7,7 +7,7 @@ tags:
   - 下载
   - 资源合集
   - Windows
-title: "全平台开源安装包，一个站下齐"
+title: "找开源安装包，别再翻Releases页"
 description: "FossNest 收录 604 个 GitHub 热门开源项目、4.8 万个官方安装文件，按 Windows/macOS/Linux/Android/鸿蒙等平台整理好，12 小时同步一次 Releases，自带镜像加速。"
 categories:
   - 工具推荐
